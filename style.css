@@ -10,3 +10,7 @@
 @media(max-width:720px){.wrap{width:calc(100% - 24px)}.top-inner{gap:8px}.top nav{width:100%;justify-content:space-between}.top nav a{flex:1;justify-content:center;padding:7px 6px}.hero{margin-top:14px;border-radius:15px}.hero-mark{display:none}.hero h1{font-size:clamp(1.75rem,6.4vw,2.35rem)}.semester-grid{grid-template-columns:1fr}.semester-card{padding:16px}.lesson-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr))}.controls{padding:12px}.progress{width:100%}}
 @media(max-width:400px){.selects label{flex-basis:100%}.top nav a{font-size:.8rem}.hero-actions a{width:100%}.hero-actions{gap:7px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* حرف ض — هوية القناة */
+.hero{position:relative;overflow:hidden;isolation:isolate}
+.hero::before{content:"ض";position:absolute;z-index:-1;inset-inline-end:-.08em;top:-.42em;font-family:Amiri,Georgia,serif;font-size:clamp(9rem,22vw,14rem);line-height:1;color:rgba(241,214,158,.13);pointer-events:none}
